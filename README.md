@@ -74,9 +74,9 @@ Built with the **MongoDB, Express.js, React, and Node.js (MERN) stack** with a f
 
 ---
 
-# Tech Stack
+## Tech Stack
 
-## Frontend
+### Frontend
 
 - React.js
 - Vite
@@ -88,7 +88,7 @@ Built with the **MongoDB, Express.js, React, and Node.js (MERN) stack** with a f
 - Lucide React Icons
 - Day.js
 
-## Backend
+### Backend
 
 - Node.js
 - Express.js
@@ -101,7 +101,7 @@ Built with the **MongoDB, Express.js, React, and Node.js (MERN) stack** with a f
 
 ---
 
-# Project Structure
+## Project Structure
 
 ```
 smart-todo-app/
@@ -162,9 +162,9 @@ smart-todo-app/
 
 ---
 
-# Installation & Setup
+## Installation & Setup
 
-## 1. Clone Repository
+### 1. Clone Repository
 
 ```bash
 git clone https://github.com/your-username/smart-todo-app.git
@@ -174,7 +174,7 @@ cd smart-todo-app
 
 ---
 
-# Backend Setup
+### Backend Setup
 
 Navigate to backend:
 
@@ -220,7 +220,7 @@ http://localhost:3000
 
 ---
 
-# Frontend Setup
+### Frontend Setup
 
 Navigate to frontend:
 
@@ -248,9 +248,9 @@ http://localhost:5173
 
 ---
 
-# API Endpoints
+## API Endpoints
 
-## Authentication Routes
+### Authentication Routes
 
 | Method | Endpoint                          | Description          |
 | ------ | --------------------------------- | -------------------- |
@@ -261,7 +261,7 @@ http://localhost:5173
 
 ---
 
-## Task Routes
+### Task Routes
 
 Authentication required.
 
@@ -275,7 +275,7 @@ Authentication required.
 
 ---
 
-## User Routes
+### User Routes
 
 | Method | Endpoint           | Description             |
 | ------ | ------------------ | ----------------------- |
@@ -283,7 +283,7 @@ Authentication required.
 
 ---
 
-# Authentication Flow
+## Authentication Flow
 
 1. User registers an account.
 2. Password is hashed before storing in MongoDB.
@@ -294,7 +294,7 @@ Authentication required.
 
 ---
 
-# Application Architecture
+## Application Architecture
 
 The project follows a clean separation of responsibilities:
 
@@ -315,7 +315,7 @@ The project follows a clean separation of responsibilities:
 
 ---
 
-# Future Improvements
+## Future Improvements
 
 Possible improvements:
 
@@ -330,9 +330,9 @@ Possible improvements:
 
 ---
 
-# Author
+## Author
 
-**Mursal Ali**
+Developed by **Mursal Ugas Ali**
 
  Full Stack Developer
 
